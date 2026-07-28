@@ -1,0 +1,18 @@
+# NoeTeleportWorld configuration.
+#
+# Worlds listed here block entry for any player that lacks:
+#   - the permission  noeteleportworld.bypass, OR
+#   - a temporary grant from  /ntw allow <player> <world> <seconds>
+#
+# Matching is case-insensitive and uses the world folder/name.
+protected-worlds:
+  - world_vip
+  - world_event
+
+# Maximum duration (seconds) accepted by /ntw allow. Larger values are clamped.
+# Prevents accidental/abusive overflow-length grants. 86400 = 24 hours.
+max-allow-seconds: 86400
+
+messages:
+  # MiniMessage format. https://docs.advntr.dev/minimessage/format.html
+  deny-entry: "<red>You do not have access to this world.</red>"

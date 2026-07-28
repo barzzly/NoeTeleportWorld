@@ -1,0 +1,24 @@
+name: NoeTeleportWorld
+version: '${version}'
+main: com.noesantara.noeteleportworld.NoeTeleportWorld
+api-version: '1.21'
+author: Noesantara
+description: Protects worlds from unauthorized teleport entry. Zero hot-path I/O.
+folia-supported: false
+
+commands:
+  ntw:
+    description: Manage NoeTeleportWorld access grants.
+    usage: |-
+      /ntw allow <player> <world> <seconds>
+      /ntw remove <player> <world>
+      /ntw reload
+    permission: noeteleportworld.admin
+
+permissions:
+  noeteleportworld.admin:
+    description: Access to /ntw management commands.
+    default: op
+  noeteleportworld.bypass:
+    description: Always allowed into protected worlds without a grant.
+    default: false
